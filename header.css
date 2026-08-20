@@ -1,0 +1,1390 @@
+/* =========================================================
+   SHIVOHAM FOUNDATION
+   PREMIUM MODERN WHITE HEADER
+   FIXED TOP BAR + FIXED HEADER
+========================================================= */
+
+
+/* =========================================================
+   ROOT VARIABLES
+========================================================= */
+
+:root {
+    --nav-white: #ffffff;
+    --nav-white-soft: #fafafa;
+
+    --nav-black: #111111;
+    --nav-black-soft: #222222;
+
+    --nav-text: #111111;
+    --nav-text-light: #555555;
+    --nav-muted: #777777;
+
+    --nav-gold: #b58a3c;
+    --nav-gold-light: #c9a65b;
+    --nav-gold-soft: #f5eddd;
+
+    --nav-border: rgba(0, 0, 0, 0.10);
+
+    --nav-container: 1380px;
+
+    --nav-ease: cubic-bezier(.22, .61, .36, 1);
+}
+
+
+/* =========================================================
+   GLOBAL HEADER BOX SIZING
+========================================================= */
+
+.top-bar *,
+.header *,
+.mobile-menu * {
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   BODY LOCK WHEN MOBILE MENU OPEN
+========================================================= */
+
+body.menu-open {
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   COMMON CONTAINER
+========================================================= */
+
+.container {
+    width: min(
+        calc(100% - 70px),
+        var(--nav-container)
+    );
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* =========================================================
+   TOP BAR
+   FIXED AT TOP
+========================================================= */
+
+.top-bar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 38px;
+
+    z-index: 5000;
+
+    background: #ffffff;
+
+    border-bottom:
+        1px solid
+        rgba(0, 0, 0, .08);
+
+    color: var(--nav-text);
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   TOP BAR INNER
+========================================================= */
+
+.top-bar-inner {
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+/* =========================================================
+   TOP LEFT
+========================================================= */
+
+.top-left {
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+}
+
+
+.top-left span {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: var(--nav-text);
+
+    font-size: 10px;
+
+    letter-spacing: .04em;
+}
+
+
+.top-left i {
+    color: var(--nav-gold);
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   TOP RIGHT
+========================================================= */
+
+.top-right {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+}
+
+
+.top-right > span {
+    margin-right: 7px;
+
+    color: var(--nav-muted);
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: .14em;
+}
+
+
+/* =========================================================
+   TOP SOCIAL ICONS
+========================================================= */
+
+.top-right a {
+    width: 24px;
+    height: 24px;
+
+    display: grid;
+
+    place-items: center;
+
+    border:
+        1px solid
+        rgba(0, 0, 0, .14);
+
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: var(--nav-black);
+
+    font-size: 9px;
+
+    text-decoration: none;
+
+    transition:
+        all .35s
+        var(--nav-ease);
+}
+
+
+.top-right a:hover {
+    background: var(--nav-gold);
+
+    border-color: var(--nav-gold);
+
+    color: #ffffff;
+
+    transform:
+        translateY(-2px);
+}
+
+
+/* =========================================================
+   MAIN HEADER
+   ALWAYS FIXED
+========================================================= */
+
+.header {
+    position: fixed !important;
+
+    top: 38px;
+
+    left: 0;
+
+    width: 100%;
+
+    z-index: 4000;
+
+    padding: 18px 0;
+
+    background:
+        rgba(255, 255, 255, .97);
+
+    border-bottom:
+        1px solid
+        rgba(0, 0, 0, .08);
+
+    color: var(--nav-black);
+
+    backdrop-filter: blur(18px);
+
+    -webkit-backdrop-filter:
+        blur(18px);
+
+    transition:
+        padding .4s var(--nav-ease),
+        background .4s ease,
+        box-shadow .4s ease;
+}
+
+
+/* =========================================================
+   SCROLLED HEADER
+========================================================= */
+
+.header.scrolled {
+    position: fixed !important;
+
+    top: 38px;
+
+    padding: 10px 0;
+
+    background:
+        rgba(255, 255, 255, .98);
+
+    box-shadow:
+        0 15px 45px
+        rgba(0, 0, 0, .10);
+}
+
+
+/* =========================================================
+   HEADER INNER
+========================================================= */
+
+.header-inner {
+    min-height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 40px;
+}
+
+
+/* =========================================================
+   LOGO + BRAND NAME
+========================================================= */
+
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    flex-shrink: 0;
+
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   LOGO IMAGE
+========================================================= */
+
+.logo img {
+    width: 50px;
+
+    height: 50px;
+
+    object-fit: contain;
+
+    border-radius: 12%;
+
+    transition:
+        all .45s
+        var(--nav-ease);
+}
+
+
+/* =========================================================
+   BRAND TEXT
+========================================================= */
+
+.logo-text {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+
+.logo-text strong {
+    display: block;
+
+    margin: 0;
+
+    color: var(--nav-black);
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    /* REDUCED LOGO NAME SIZE */
+    font-size: 18px;
+
+    font-weight: 500;
+
+    line-height: 1.1;
+
+    white-space: nowrap;
+}
+
+
+.logo-text small {
+    display: block;
+
+    margin-top: 3px;
+
+    color: var(--nav-gold);
+
+    font-family:
+        "Caveat",
+        cursive;
+
+    /* REDUCED TAGLINE SIZE */
+    font-size: 10px;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   SCROLLED LOGO
+========================================================= */
+
+.header.scrolled .logo img {
+    width: 47px;
+
+    height: 47px;
+}
+
+
+/* KEEP TEXT SMALL AFTER SCROLL */
+
+.header.scrolled .logo-text strong {
+    font-size: 16px;
+}
+
+
+.header.scrolled .logo-text small {
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   LOGO HOVER
+========================================================= */
+
+.logo:hover img {
+    transform:
+        scale(1.06)
+        rotate(-4deg);
+}
+
+
+/* =========================================================
+   MAIN NAVIGATION
+========================================================= */
+
+.main-nav {
+    margin-left: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 42px;
+}
+
+
+/* =========================================================
+   NAVIGATION LINKS
+========================================================= */
+
+.main-nav > a,
+.nav-dropdown > a {
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 12px 0;
+
+    color: var(--nav-black);
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: .18em;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    transition:
+        color .35s ease;
+}
+
+
+/* =========================================================
+   NAV GOLD UNDERLINE
+========================================================= */
+
+.main-nav > a::before,
+.nav-dropdown > a::before {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+
+    bottom: 2px;
+
+    width: 0;
+
+    height: 2px;
+
+    background:
+        var(--nav-gold);
+
+    transform:
+        translateX(-50%);
+
+    transition:
+        width .4s
+        var(--nav-ease);
+}
+
+
+/* =========================================================
+   NAV HOVER / ACTIVE
+========================================================= */
+
+.main-nav > a:hover,
+.main-nav > a.active,
+.nav-dropdown > a:hover,
+.nav-dropdown > a.active {
+    color:
+        var(--nav-gold);
+}
+
+
+.main-nav > a:hover::before,
+.main-nav > a.active::before,
+.nav-dropdown > a:hover::before,
+.nav-dropdown > a.active::before {
+    width: 100%;
+}
+
+
+/* =========================================================
+   SERVICES DROPDOWN
+========================================================= */
+
+.nav-dropdown {
+    position: relative;
+}
+
+
+/* =========================================================
+   DROPDOWN ARROW
+========================================================= */
+
+.nav-dropdown > a i {
+    font-size: 8px;
+
+    color:
+        var(--nav-black);
+
+    transition:
+        transform .35s ease,
+        color .35s ease;
+}
+
+
+.nav-dropdown:hover > a {
+    color:
+        var(--nav-gold);
+}
+
+
+.nav-dropdown:hover > a i {
+    transform:
+        rotate(180deg);
+
+    color:
+        var(--nav-gold);
+}
+
+
+/* =========================================================
+   DROPDOWN BOX
+========================================================= */
+
+.dropdown-menu {
+    position: absolute;
+
+    top:
+        calc(100% + 15px);
+
+    left: 50%;
+
+    width: 245px;
+
+    padding: 8px;
+
+    background:
+        #ffffff;
+
+    border:
+        1px solid
+        rgba(0, 0, 0, .10);
+
+    box-shadow:
+        0 25px 70px
+        rgba(0, 0, 0, .13);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transform:
+        translate(-50%, 15px);
+
+    transition:
+        opacity .35s ease,
+        transform .35s ease,
+        visibility .35s ease;
+}
+
+
+/* =========================================================
+   DROPDOWN SHOW
+========================================================= */
+
+.nav-dropdown:hover .dropdown-menu {
+    opacity: 1;
+
+    visibility: visible;
+
+    transform:
+        translate(-50%, 0);
+}
+
+
+/* =========================================================
+   DROPDOWN TOP ARROW
+========================================================= */
+
+.dropdown-menu::before {
+    content: "";
+
+    position: absolute;
+
+    top: -6px;
+
+    left: 50%;
+
+    width: 11px;
+
+    height: 11px;
+
+    background:
+        #ffffff;
+
+    border-left:
+        1px solid
+        rgba(0, 0, 0, .10);
+
+    border-top:
+        1px solid
+        rgba(0, 0, 0, .10);
+
+    transform:
+        translateX(-50%)
+        rotate(45deg);
+}
+
+
+/* =========================================================
+   DROPDOWN LINKS
+========================================================= */
+
+.dropdown-menu a {
+    position: relative;
+
+    display: block;
+
+    padding:
+        14px 16px;
+
+    color:
+        #222222;
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    letter-spacing: .08em;
+
+    text-decoration: none;
+
+    transition:
+        all .3s ease;
+}
+
+
+/* =========================================================
+   DROPDOWN GOLD LINE
+========================================================= */
+
+.dropdown-menu a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 50%;
+
+    width: 0;
+
+    height: 1px;
+
+    background:
+        var(--nav-gold);
+
+    transition:
+        width .3s ease;
+}
+
+
+/* =========================================================
+   DROPDOWN HOVER
+========================================================= */
+
+.dropdown-menu a:hover {
+    padding-left: 25px;
+
+    color:
+        var(--nav-gold);
+
+    background:
+        var(--nav-gold-soft);
+}
+
+
+.dropdown-menu a:hover::after {
+    width: 10px;
+}
+
+
+/* =========================================================
+   DONATE BUTTON
+========================================================= */
+
+.header-donate,
+.donate-primary-btn {
+    min-height: 45px;
+
+    padding:
+        0 21px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    flex-shrink: 0;
+
+    background:
+        var(--nav-gold);
+
+    color:
+        #ffffff;
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: .15em;
+
+    text-decoration: none;
+
+    transition:
+        all .4s
+        var(--nav-ease);
+}
+
+
+.header-donate i,
+.donate-primary-btn i {
+    font-size: 10px;
+}
+
+
+.header-donate:hover,
+.donate-primary-btn:hover {
+   
+
+    color:
+        #ffffff;
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 12px 30px
+        rgba(181, 138, 60, .22);
+}
+
+
+/* =========================================================
+   MOBILE MENU BUTTON
+========================================================= */
+
+.mobile-menu-btn {
+    display: none;
+
+    width: 44px;
+
+    height: 44px;
+
+    border:
+        1px solid
+        rgba(0, 0, 0, .18);
+
+    background:
+        #ffffff;
+
+    color:
+        var(--nav-black);
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition:
+        all .3s ease;
+}
+
+
+.mobile-menu-btn:hover {
+    background:
+        var(--nav-gold);
+
+    border-color:
+        var(--nav-gold);
+
+    color:
+        #ffffff;
+}
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+.mobile-menu {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    background:
+        #111111;
+
+    color:
+        #ffffff;
+
+    transform:
+        translateX(100%);
+
+    transition:
+        transform .65s
+        cubic-bezier(.77, 0, .18, 1);
+}
+
+
+/* =========================================================
+   MOBILE MENU ACTIVE
+========================================================= */
+
+.mobile-menu.active {
+    transform:
+        translateX(0);
+}
+
+
+/* =========================================================
+   MOBILE MENU WRAPPER
+========================================================= */
+
+.mobile-menu__wrapper {
+    width:
+        calc(100% - 40px);
+
+    max-width:
+        700px;
+
+    height: 100%;
+
+    margin: auto;
+
+    padding:
+        25px 0;
+
+    display: flex;
+
+    flex-direction:
+        column;
+}
+
+
+/* =========================================================
+   MOBILE HEADER
+========================================================= */
+
+.mobile-menu__header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content:
+        space-between;
+}
+
+
+/* =========================================================
+   MOBILE LOGO
+========================================================= */
+
+.logo-container {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color:
+        #ffffff;
+
+    text-decoration:
+        none;
+}
+
+
+.logo-container img {
+    width: 46px;
+
+    height: 46px;
+
+    object-fit: contain;
+
+    border-radius: 50%;
+}
+
+
+.logo-container .logo-text {
+    display: flex;
+
+    flex-direction:
+        column;
+}
+
+
+.logo-container .logo-text strong {
+    display: block;
+
+    color:
+        #ffffff;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    line-height: 1.1;
+}
+
+
+.logo-container .logo-text small {
+    display: block;
+
+    margin-top: 3px;
+
+    color:
+        var(--nav-gold-light);
+
+    font-family:
+        "Caveat",
+        cursive;
+
+    font-size: 10px;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   MOBILE CLOSE BUTTON
+========================================================= */
+
+.close-mobile-menu {
+    width: 43px;
+
+    height: 43px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.22);
+
+    background:
+        transparent;
+
+    color:
+        #ffffff;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition:
+        all .35s ease;
+}
+
+
+.close-mobile-menu:hover {
+    background:
+        var(--nav-gold);
+
+    border-color:
+        var(--nav-gold);
+
+    color:
+        #111111;
+
+    transform:
+        rotate(90deg);
+}
+
+
+/* =========================================================
+   MOBILE NAVIGATION
+========================================================= */
+
+.mobile-nav {
+    margin-top: 60px;
+
+    display: flex;
+
+    flex-direction:
+        column;
+}
+
+
+.mobile-nav a {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    padding:
+        17px 0;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,.12);
+
+    color:
+        rgba(255,255,255,.88);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(
+            30px,
+            8vw,
+            48px
+        );
+
+    font-weight:
+        400;
+
+    text-decoration:
+        none;
+
+    transition:
+        all .4s
+        var(--nav-ease);
+}
+
+
+.mobile-nav a:hover,
+.mobile-nav a.active {
+    padding-left: 12px;
+
+    color:
+        var(--nav-gold-light);
+}
+
+
+/* =========================================================
+   MOBILE SOCIAL
+========================================================= */
+
+.mobile-menu .social {
+    margin-top: auto;
+
+    display: flex;
+
+    gap: 9px;
+}
+
+
+.mobile-menu .social a {
+    width: 36px;
+
+    height: 36px;
+
+    display: grid;
+
+    place-items: center;
+
+    border:
+        1px solid
+        rgba(255,255,255,.18);
+
+    border-radius: 50%;
+
+    color:
+        rgba(255,255,255,.72);
+
+    font-size: 11px;
+
+    text-decoration:
+        none;
+
+    transition:
+        all .35s ease;
+}
+
+
+.mobile-menu .social a:hover {
+    background:
+        var(--nav-gold);
+
+    border-color:
+        var(--nav-gold);
+
+    color:
+        #ffffff;
+
+    transform:
+        translateY(-3px);
+}
+
+
+/* =========================================================
+   DESKTOP FIX
+========================================================= */
+
+@media (min-width: 851px) {
+
+    .header {
+        position:
+            fixed !important;
+
+        top:
+            38px !important;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .container {
+        width:
+            calc(100% - 50px);
+    }
+
+    .header-inner {
+        gap: 25px;
+    }
+
+    .main-nav {
+        gap: 23px;
+    }
+
+    .main-nav > a,
+    .nav-dropdown > a {
+        font-size: 9px;
+
+        letter-spacing: .12em;
+    }
+
+    .logo-text strong {
+        font-size: 16px;
+    }
+
+    .logo-text small {
+        font-size: 9px;
+    }
+
+    .header-donate,
+    .donate-primary-btn {
+        padding:
+            0 14px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 850px) {
+
+    .top-bar {
+        display: none;
+    }
+
+    .header {
+        top:
+            0 !important;
+
+        padding:
+            13px 0;
+    }
+
+    .header.scrolled {
+        top:
+            0 !important;
+
+        padding:
+            10px 0;
+    }
+
+    .container {
+        width:
+            calc(100% - 30px);
+    }
+
+    .main-nav,
+    .header-donate {
+        display:
+            none;
+    }
+
+    .mobile-menu-btn {
+        display:
+            grid;
+
+        place-items:
+            center;
+
+        margin-left:
+            auto;
+    }
+
+    .logo {
+        gap: 8px;
+    }
+
+    .logo img {
+        width:
+            47px;
+
+        height:
+            47px;
+    }
+
+    .header.scrolled .logo img {
+        width:
+            42px;
+
+        height:
+            42px;
+    }
+
+    /* SMALL MOBILE HEADER TEXT */
+
+    .logo-text strong {
+        font-size:
+            16px;
+    }
+
+    .logo-text small {
+        font-size:
+            9px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        width:
+            calc(100% - 24px);
+    }
+
+    .logo {
+        gap:
+            7px;
+    }
+
+    .logo img {
+        width:
+            43px;
+
+        height:
+            43px;
+    }
+
+    .header.scrolled .logo img {
+        width:
+            40px;
+
+        height:
+            40px;
+    }
+
+    .logo-text strong {
+        font-size:
+            14px;
+    }
+
+    .logo-text small {
+        font-size:
+            8px;
+    }
+
+    .mobile-menu__wrapper {
+        width:
+            calc(100% - 30px);
+    }
+
+    .mobile-nav {
+        margin-top:
+            50px;
+    }
+
+    .mobile-nav a {
+        font-size:
+            32px;
+    }
+
+    .logo-container .logo-text strong {
+        font-size:
+            14px;
+    }
+
+    .logo-container .logo-text small {
+        font-size:
+            9px;
+    }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .logo-text strong {
+        font-size:
+            13px;
+    }
+
+    .logo-text small {
+        font-size:
+            8px;
+    }
+
+    .mobile-nav a {
+        font-size:
+            29px;
+    }
+
+}
